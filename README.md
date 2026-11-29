@@ -1,16 +1,34 @@
-## Hi there 👋
+# Personal Homepage
 
-<!--
-**Harry-Baek/Harry-Baek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This is my personal homepage created for the Open Source Software Practice course at Sungkyunkwan University.
 
-Here are some ideas to get you started:
+## Website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+https://harry-baek.github.io
+
+## Contents
+
+- About: A brief introduction about myself.
+- Education: My major and double major.
+- Projects: An introduction to my projects.
+- Contact: My GitHub profile.
+
+## Technologies
+
+- HTML
+- CSS
+- GitHub Pages
+
+## File Structure
+
+- index.html: Main structure and content of the homepage.
+- style.css: Design and layout of the homepage.
+- README.md: Description of the repository.
+
+## How to Run
+
+Clone or download this repository and open index.html in a web browser.
+
+## Deployment
+
+This website is deployed using GitHub Pages from the main branch.
