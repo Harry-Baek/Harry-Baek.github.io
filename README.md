@@ -23,6 +23,7 @@ https://harry-baek.github.io
 
 - index.html: Main structure and content of the homepage.
 - style.css: Design, responsive layout, and hover effects.
+- profile.png: GitHub profile image used as the logo and favicon.
 - README.md: Description of the repository.
 
 ## How to Run
