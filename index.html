@@ -4,74 +4,179 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal homepage of Harry Baek, a Mathematics and Software student at Sungkyunkwan University.">
     <title>Harry Baek | Personal Homepage</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body>
 
-    <header>
-        <h1>Harry Baek</h1>
-        <p>Mathematics & Software Student</p>
-    </header>
-
     <nav>
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <div class="nav-container">
+            <a class="logo" href="#">HB.</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
     </nav>
 
+    <header>
+        <div class="hero">
+            <p class="eyebrow">WELCOME TO MY WEBSITE</p>
+            <h1>Hi, I'm Harry Baek.</h1>
+            <h2>Mathematics & Software Student</h2>
+            <p class="hero-description">
+                Exploring mathematics, technology, and problem solving.
+            </p>
+
+            <div class="hero-buttons">
+                <a class="button primary" href="#projects">
+                    View Projects &darr;
+                </a>
+                <a class="button secondary"
+                   href="https://github.com/Harry-Baek">
+                    GitHub &nearr;
+                </a>
+            </div>
+        </div>
+    </header>
+
     <main>
+
         <section id="about">
-            <h2>About</h2>
+            <p class="section-label">01 / INTRODUCTION</p>
+            <h2>About Me</h2>
+
             <p>
                 Hello! I am a student at Sungkyunkwan University,
                 majoring in Mathematics and double majoring in Software.
                 I am interested in problem solving, software development,
                 and mathematics.
             </p>
+
             <p>
                 I have also worked as a mathematics instructor
-                since the age of 20.
+                since the age of 20. Through teaching, I have learned
+                the importance of understanding problems from different
+                perspectives and explaining complex ideas clearly.
+            </p>
+
+            <p>
+                I enjoy exploring how mathematical concepts can be
+                applied to practical problems through software.
             </p>
         </section>
 
         <section id="education">
+            <p class="section-label">02 / EDUCATION</p>
             <h2>Education</h2>
-            <h3>Sungkyunkwan University</h3>
-            <p>Major: Mathematics</p>
-            <p>Double Major: Software</p>
+
+            <div class="education-card">
+                <p class="card-label">UNIVERSITY</p>
+                <h3>Sungkyunkwan University</h3>
+                <p>Major in Mathematics</p>
+                <p>Double Major in Software</p>
+
+                <h4>Relevant Coursework</h4>
+
+                <div class="tags">
+                    <span>Algorithms</span>
+                    <span>Machine Learning</span>
+                    <span>Computer Vision</span>
+                    <span>Software Engineering</span>
+                    <span>Cryptography</span>
+                    <span>Open Source Software</span>
+                </div>
+            </div>
         </section>
 
         <section id="projects">
+            <p class="section-label">03 / MY WORK</p>
             <h2>Projects</h2>
 
-            <h3>Exchange Mate</h3>
-            <p>
-                An Android application for checking exchange rates
-                and calculating currency conversions.
+            <p class="section-description">
+                Selected projects from my university coursework.
             </p>
 
-            <h3>Personal Knowledge Management System</h3>
-            <p>
-                A local-first knowledge management system using
-                Retrieval-Augmented Generation (RAG).
-            </p>
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <p class="card-label">PROJECT 01</p>
+                    <h3>Exchange Mate</h3>
+
+                    <p>
+                        An Android application for checking exchange
+                        rates and calculating currency conversions.
+                    </p>
+
+                    <ul>
+                        <li>Exchange rate information</li>
+                        <li>Currency conversion calculator</li>
+                        <li>Favorite currencies</li>
+                        <li>Conversion history</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Java</span>
+                        <span>Android</span>
+                        <span>Retrofit</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <p class="card-label">PROJECT 02</p>
+                    <h3>Personal Knowledge Management</h3>
+
+                    <p>
+                        A local-first knowledge management system
+                        using Retrieval-Augmented Generation (RAG).
+                    </p>
+
+                    <ul>
+                        <li>Document management and summarization</li>
+                        <li>Document-based question answering</li>
+                        <li>Learning question generation</li>
+                        <li>Knowledge map visualization</li>
+                    </ul>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>RAG</span>
+                    </div>
+                </article>
+
+            </div>
         </section>
 
         <section id="contact">
+            <p class="section-label">04 / GET IN TOUCH</p>
             <h2>Contact</h2>
+
             <p>
-                GitHub:
-                <a href="https://github.com/Harry-Baek">
-                    Harry-Baek
-                </a>
+                You can find my repositories and development activities
+                on GitHub.
             </p>
+
+            <a class="contact-card"
+               href="https://github.com/Harry-Baek">
+                <div>
+                    <strong>GitHub</strong>
+                    <p>@Harry-Baek</p>
+                </div>
+                <span>&nearr;</span>
+            </a>
         </section>
+
     </main>
 
     <footer>
         <p>&copy; 2026 Harry Baek</p>
+        <p>Built with HTML & CSS | Hosted on GitHub Pages</p>
+        <a href="#">Back to top &uarr;</a>
     </footer>
 
 </body>
