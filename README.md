@@ -22,7 +22,8 @@ https://harry-baek.github.io
 ## File Structure
 
 - index.html: Main structure and content of the homepage.
-- style.css: Design and layout of the homepage.
+- style.css: Design, responsive layout, and hover effects.
+- favicon.svg: Custom website icon.
 - README.md: Description of the repository.
 
 ## How to Run
